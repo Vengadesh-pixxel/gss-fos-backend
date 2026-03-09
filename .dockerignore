@@ -1,0 +1,4 @@
+node_modules
+dockerfiles
+# *.env
+.next
